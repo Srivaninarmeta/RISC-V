@@ -152,7 +152,8 @@ The waveform screenshot included below shows the operand values and the calculat
 
 The screenshot shows the TL-Verilog source code configured for roll number `24EG104B45`, including the operand assignments.
 
-![Makerchip TL-Verilog code](images/CODE.webp)
+![Makerchip TL-Verilog code]<img width="1920" height="1020" alt="CODE" src="https://github.com/user-attachments/assets/69899bd3-7a17-4a83-9dfa-0dc2cba8aca4" />
+
 
 ### 6.2 Simulation Waveform
 
@@ -165,13 +166,15 @@ The waveform screenshot shows the input operands and the calculated pipeline out
 - `$Z = 0x3B` (59)
 - `$Y = 0x33A` (826)
 
-![Makerchip simulation waveform](images/WAVE_FORM.webp)
+![Makerchip simulation waveform]<img width="1920" height="1020" alt="WAVE_FORM" src="https://github.com/user-attachments/assets/0c91ab1c-8d25-460b-aa43-835605608c52" />
+
 
 ### 6.3 Pipeline Diagram
 
 The Makerchip diagram illustrates the `/top` module containing the `|calc` pipeline, with inputs entering at stage `@0` and arithmetic/output logic at stage `@1`.
 
-![Makerchip pipeline diagram](images/DIAGRAM.webp)
+![Makerchip pipeline diagram]
+<img width="1920" height="1020" alt="DIAGRAM" src="https://github.com/user-attachments/assets/a30f4e26-8884-41ef-9e0c-d08a9f9e716d" />
 
 ## 7. Conclusion
 
